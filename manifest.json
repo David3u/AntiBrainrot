@@ -1,0 +1,40 @@
+{
+    "manifest_version": 3,
+    "name": "Anti Brain Rot",
+    "version": "1.0.0",
+    "description": "Automatically closes YouTube videos and shorts based on filter criteria",
+    "permissions": [
+        "tabs",
+        "scripting"
+    ],
+    "host_permissions": [
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*"
+    ],
+    "content_scripts": [
+        {
+            "matches": [
+                "https://www.youtube.com/*",
+                "https://m.youtube.com/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_end"
+        }
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "filters.json"
+            ],
+            "matches": [
+                "https://www.youtube.com/*",
+                "https://m.youtube.com/*"
+            ]
+        }
+    ],
+    "icons": {
+        "16": "icon16.png"
+    }
+}

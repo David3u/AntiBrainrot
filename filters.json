@@ -1,0 +1,13 @@
+{
+    "blockedWords": [
+        "emma",
+        "jenny",
+        "ellie",
+        "aunty beth",
+        "toysplay",
+        "toysandcolors",
+        "auntie joyce",
+        "uncle tim"
+    ],
+    "blockShorts": true
+}
